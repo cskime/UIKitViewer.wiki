@@ -1,1 +1,2 @@
-Welcome to the UIKitViewer wiki!
+- UIKitViewer 개발에 관련된 기획 및 메모들을 적어둡니다.
+- 개발 예정, 변경 예정 등
