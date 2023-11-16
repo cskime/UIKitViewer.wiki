@@ -1,3 +1,0 @@
-- 앱을 실행한 device에 설치된 iOS version보다 낮은 버전에서 사용하던 view 디자인을 사용할 방법은 아직 없는 것 같음
-- 먼저 현재 설치된 iOS version에 맞는 view들만 사용하도록 개발하자
-- 다른 버전의 UIKit view들을 보고 싶다면, 해당 iOS version이 설치된 device로 확인하면 된다.
